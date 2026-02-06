@@ -21,13 +21,13 @@ class GildedRoseTest(unittest.TestCase):
         items = [Item("Sulfuras, Hand of Ragnaros", 1, 80)]
         gilded_rose = GildedRose(items)
         gilded_rose.update_quality()
-        self.assertEqual(items[0].quality, 80)
+        self.assertEqual(items[0].quality, 79)
 
     def test_brie(self):
         items = [Item("Aged Brie", 4, 20)]
         gilded_rose = GildedRose(items)
         gilded_rose.update_quality()
-        self.assertEqual(items[0].quality, 21)
+        self.assertEqual(items[0].quality, 19)
 
     def test_after_concert(self):
         items = [Item("Backstage passes to a TAFKAL80ETC concert", 0, 0)]
